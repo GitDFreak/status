@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:03:50.355Z",
+ "generatedAt": "2026-12-15T13:07:25.803Z",
  "timeZone": "Europe/Paris",
  "days": 365,
  "sites": {
@@ -1758,7 +1758,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
@@ -3519,7 +3519,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
@@ -5280,7 +5280,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
@@ -7071,7 +7071,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
@@ -8870,7 +8870,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
@@ -10639,7 +10639,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuuuuuuuuuuunnnnnnnnnn",
+     "hours": "uuuuuuuuuuuuuuunnnnnnnnn",
      "partial": true
     }
    ],
