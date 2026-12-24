@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T03:04:18.738Z",
+ "generatedAt": "2026-12-24T04:03:42.215Z",
  "timeZone": "Europe/Paris",
  "days": 365,
  "sites": {
@@ -13,11 +13,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1289,
-    "timeDay": 1328,
-    "timeWeek": 1291,
-    "timeMonth": 1121,
-    "timeYear": 1289
+    "time": 1290,
+    "timeDay": 1312,
+    "timeWeek": 1345,
+    "timeMonth": 1128,
+    "timeYear": 1290
    },
    "days": [
     {
@@ -1785,7 +1785,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
@@ -1801,11 +1801,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1036,
-    "timeDay": 740,
-    "timeWeek": 793,
-    "timeMonth": 851,
-    "timeYear": 1036
+    "time": 1037,
+    "timeDay": 1141,
+    "timeWeek": 874,
+    "timeMonth": 861,
+    "timeYear": 1037
    },
    "days": [
     {
@@ -3573,7 +3573,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
@@ -3590,8 +3590,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 122,
-    "timeDay": 148,
-    "timeWeek": 121,
+    "timeDay": 119,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 122
    },
@@ -5361,7 +5361,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
@@ -5372,15 +5372,15 @@
    "url": "https://www.datafreak.fr",
    "startTime": "2026-09-15T18:04:27.980Z",
    "stats": {
-    "uptime": "90.82%",
+    "uptime": "90.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "90.82%",
+    "uptimeYear": "90.92%",
     "time": 595,
-    "timeDay": 264,
-    "timeWeek": 415,
-    "timeMonth": 443,
+    "timeDay": 627,
+    "timeWeek": 464,
+    "timeMonth": 449,
     "timeYear": 595
    },
    "days": [
@@ -7179,7 +7179,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
@@ -7198,15 +7198,15 @@
    "url": "https://freaklabs.io",
    "startTime": "2026-09-15T18:04:28.495Z",
    "stats": {
-    "uptime": "90.82%",
+    "uptime": "90.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "90.82%",
+    "uptimeYear": "90.92%",
     "time": 614,
-    "timeDay": 350,
-    "timeWeek": 435,
-    "timeMonth": 423,
+    "timeDay": 636,
+    "timeWeek": 467,
+    "timeMonth": 430,
     "timeYear": 614
    },
    "days": [
@@ -9005,7 +9005,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
@@ -9029,11 +9029,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 844,
-    "timeDay": 681,
-    "timeWeek": 816,
-    "timeMonth": 762,
-    "timeYear": 844
+    "time": 846,
+    "timeDay": 1046,
+    "timeWeek": 864,
+    "timeMonth": 772,
+    "timeYear": 846
    },
    "days": [
     {
@@ -10801,7 +10801,7 @@
      "down": 0,
      "degraded": 0,
      "uptime": 100,
-     "hours": "uuuuunnnnnnnnnnnnnnnnnnn",
+     "hours": "uuuuuunnnnnnnnnnnnnnnnnn",
      "partial": true
     }
    ],
